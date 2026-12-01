@@ -1,0 +1,20 @@
+{
+  "name": "mako",
+  "package": "mako",
+  "version": "1.0.0",
+  "title": "مكتبة mako — قوالب النصوص للغة APL",
+  "description": "قوالب النصوص. كلمات عربية للغة APL تلف حزمة mako.",
+  "entry": "mako_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "mako"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "mako"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-mako"
+}
